@@ -1,3 +1,6 @@
 [submodule "TCES-430-Lab-6"]
 	path = TCES-430-Lab-6
 	url = https://github.com/landonroxypal-repo/TCES-430-Lab-6
+[submodule "TCES_430_LAB_6"]
+	path = TCES_430_LAB_6
+	url = https://github.com/pheonixfighter/TCES_430_LAB_6
