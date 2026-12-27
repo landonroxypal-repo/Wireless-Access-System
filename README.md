@@ -1,6 +1,6 @@
 <div align="center">
 
-# Wireless Access Control & Messaging System 🔐
+# Wireless Access Control & Messaging System
 
 ### Landon Wardle, Robert Cromer
 ### TCES 430 Microprocessor System Design, Lab 6
